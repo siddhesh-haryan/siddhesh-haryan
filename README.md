@@ -19,6 +19,12 @@ I'm a full-stack engineer in Mumbai. At **DZINR** I build web platforms and syst
 
 Custom stores run on my own commerce backend, written in Go on PostgreSQL: orders, invoices and stock in one database the client owns.
 
+**Websites and web apps I've built**
+
+- [Praeferre](https://siddhesh.studio/work/praeferre): a 21-page Next.js website with its own blog and media CMS for an AI security, privacy and compliance company (lead developer)
+- [Real1Connect](https://siddhesh.studio/work/real1connect): a platform for real estate channel partners in India, with leads, a CRM, commissions, a broker portal, a mobile app and an admin panel (full-stack developer on the team)
+- [Roxy's Dream](https://siddhesh.studio/work/roxys-dream): an educator's whole business in one place, with video courses, homework-gated lessons, a podcast and paid one-to-one sessions
+
 **My stack**
 
 | | |
