@@ -19,9 +19,17 @@ I'm a full-stack engineer in Mumbai. At **DZINR** I build web platforms and syst
 
 Custom stores run on my own commerce backend, written in Go on PostgreSQL: orders, invoices and stock in one database the client owns.
 
-**What I work with**
+**My stack**
 
-`Flutter` `Dart` `Kotlin` `Swift` `React Native` `React` `Next.js` `Go` `Node.js` `NestJS` `FastAPI` `PostgreSQL` `MongoDB` `Firebase` `Shopify`
+| | |
+|---|---|
+| **Languages** | `Go (Golang)` `Rust` `TypeScript` `Swift` `Kotlin` `Dart` |
+| **Backend** | `Go` `Rust` `Node.js` `NestJS` `FastAPI` |
+| **Mobile** | `Swift` `SwiftUI` `Kotlin` `Jetpack Compose` `Flutter` `Riverpod` `Bloc` `React Native` `Expo` |
+| **Web** | `Next.js` `React` `TypeScript` `Tailwind CSS` |
+| **Ecommerce** | `Shopify` `Storefront API` `Hydrogen` `Razorpay` `CCAvenue` `Stripe` |
+| **Data** | `PostgreSQL` `MongoDB` `Redis` `Supabase` `Firebase` |
+| **Ship & run** | `AWS` `Vercel` `Codemagic` `EAS` `RevenueCat` `Sentry` `Figma` |
 
 **Things I've written**
 
