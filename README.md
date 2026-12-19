@@ -31,11 +31,4 @@ Custom stores run on my own commerce backend, written in Go on PostgreSQL: order
 | **Data** | `PostgreSQL` `MongoDB` `Redis` `Supabase` `Firebase` |
 | **Ship & run** | `AWS` `Vercel` `Codemagic` `EAS` `RevenueCat` `Sentry` `Figma` |
 
-**Things I've written**
-
-- [How much does app development cost in India?](https://siddhesh.studio/guides/app-development-cost-india)
-- [Flutter vs React Native in 2026](https://siddhesh.studio/guides/flutter-vs-react-native)
-- [How to scope and build an MVP app](https://siddhesh.studio/guides/mvp-app-development)
-- [How long does it take to build an app?](https://siddhesh.studio/guides/how-long-does-it-take-to-build-an-app)
-
 **Need a website, store or app?** I take on a few projects at a time, with a fixed-scope proposal and weekly builds you can test. See my work and get in touch at [siddhesh.studio](https://siddhesh.studio) or on [LinkedIn](https://www.linkedin.com/in/siddhesh-haryan-6a5739318/).
